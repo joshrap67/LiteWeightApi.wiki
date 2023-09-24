@@ -1,0 +1,1 @@
+Really simple. Just registered for it on the Firebase console and then the API sends messages
