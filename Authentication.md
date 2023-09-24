@@ -1,0 +1,1 @@
+Firebase authentication is used for authenticating users to the API. The tokens are verified in the API by ensuring they are signed properly by Google. The firebase user id is then grabbed from the payload of the token and all operations for the request are scoped only to this user id.
