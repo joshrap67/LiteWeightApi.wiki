@@ -1,1 +1,3 @@
 Firebase authentication is used for authenticating users to the API. The tokens are verified in the API by ensuring they are signed properly by Google. The firebase user id is then grabbed from the payload of the token and all operations for the request are scoped only to this user id.
+
+Do note that authentication will only work if the app's signing keys are registered on firebase. There are signing keys for both debug and release mode. The release mode one is just the fingerprint of the private key used to sign the app on release.
