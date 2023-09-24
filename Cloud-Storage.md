@@ -1,0 +1,3 @@
+I use Google Cloud Storage directly from the google cloud console instead of firebase since initially I erroneously thought that you can only have one bucket in Firebase. This is all irrelevant now since the buckets are created and just can be used directly in code where it doesn't matter what UI you use to access them.
+
+Only one of the buckets right now is private and that's just the bucket that holds the default profile image that the server downloads when creating a new user.
